@@ -1,4 +1,4 @@
-# ✉️ Communication Log
+# ✉️ Communication Log — SideScroll Syndicate
 
 This page stores all emails sent to the client and their responses.
 
