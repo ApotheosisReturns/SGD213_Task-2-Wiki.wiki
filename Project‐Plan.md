@@ -1,4 +1,4 @@
-# 📅 Project Plan
+# 📅 Project Plan — SideScroll Syndicate
 
 ## Week 1
 - Client communication  
