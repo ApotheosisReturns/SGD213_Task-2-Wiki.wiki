@@ -1,7 +1,13 @@
 # 📊 UML Diagrams
 
-''
-## Player System
+Below are the UML diagrams for the core systems in the platformer project.  
+All diagrams are formatted using monospaced ASCII so they render correctly in GitHub.
+
+---
+
+## **Player System UML**
+
+```
 +-------------------+
 |   PlayerInput     |
 +-------------------+
@@ -27,10 +33,13 @@
 | +TakeDamage()     |
 | +Die()            |
 +-------------------+
-''
+```
 
-''
-## Enemy System
+---
+
+## **Enemy System UML**
+
+```
 +-------------------+
 | EnemyController   |
 +-------------------+
@@ -45,10 +54,13 @@
 +-------------------+
 | +OnCollision()    |
 +-------------------+
-''
+```
 
-''
-## Pickup System
+---
+
+## **Pickup System UML**
+
+```
 +-------------------+
 |   PickupBase      |
 +-------------------+
@@ -64,4 +76,6 @@
 +-------------------+        +-------------------+
 | +ApplyEffect()    |        | +ApplyEffect()    |
 +-------------------+        +-------------------+
-''
+```
+
+---
