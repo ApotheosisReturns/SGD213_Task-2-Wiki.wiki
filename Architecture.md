@@ -46,16 +46,19 @@ Each prefab exposes editable variables in the Unity Inspector.
 
 ---
 
-## 🗂️ Folder Structure (Recommended)
+## 📁 Recommended Folder Structure
+
+```
 /Assets
-├── Scripts
-│    ├── Player
-│    ├── Enemies
-│    ├── Pickups
-│    ├── Systems
-│    └── Managers
-├── Prefabs
-├── Art
-├── Audio
-├── Scenes
-└── Documentation
+ ├── Scripts
+ │    ├── Player
+ │    ├── Enemies
+ │    ├── Pickups
+ │    ├── Systems
+ │    └── Managers
+ ├── Prefabs
+ ├── Art
+ ├── Audio
+ ├── Scenes
+ └── Documentation
+```
