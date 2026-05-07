@@ -29,6 +29,34 @@ Kind regards,
 Ronaldo  
 SideScroll Syndicate
 
+Reply 1 
+
+Hi SideScroll Syndicate,
+
+(Please make sure your team can also read this exchange even if it's copied into your Task 2 tech spec)
+
+I'm happy to provide additional insight!
+
+    Would you prefer the game to use 2D sprites or 3D models for the art style?
+
+I would prefer 2D sprites so they can match up with my artwork.
+
+    For level creation, would you rather work with a tilemap/grid system or modular prefabs you can drag and place?
+
+I'm a little lost to exactly what would be better. I'll leave it to your judgement. Whatever you think would be easier for an artist to get everything in there. I do remember hearing about tilesets being a good way!
+
+    For enemies, do you want simple patrol behaviour, or should we include additional behaviours like jumping or chasing?
+
+Just a simple patrol would stuffiest. Any additional features would be cool to see though! (Extra grades)
+
+    For pickups, which types would you like included in the first version (health, coins, power-ups, etc.)?
+
+I think to keep it simple just a health, coin, and maybe jump-boost powerup? 
+Thank you for your work!
+
+Kind regards,
+
+Arden Sedmak 
 
 ## Email 2 — Member 2
 (Insert email)
