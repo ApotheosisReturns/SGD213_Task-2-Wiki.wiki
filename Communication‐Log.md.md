@@ -33,8 +33,6 @@ Reply 1
 
 Hi SideScroll Syndicate,
 
-(Please make sure your team can also read this exchange even if it's copied into your Task 2 tech spec)
-
 I'm happy to provide additional insight!
 
     Would you prefer the game to use 2D sprites or 3D models for the art style?
