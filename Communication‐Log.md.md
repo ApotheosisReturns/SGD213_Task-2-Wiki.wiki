@@ -68,9 +68,11 @@ Hello Arden,
 
 Our team at SideScroll Syndicate almost have everything they need to create your game. There are just a few final things that we need clarification on so that we will be able to make a game that best suits your vision.
 
-First off, we want to know if there are any specific game mechanics that you want included, such as jump pads or a dash ability. On the same note, are there any mechanics that are generally included in platformers that you don't want in your game?
-Is there a specific art style or theme you want for the game? We understand that any art that we put into the game will be placeholders for your own art, but we still want our placeholder art to fit the style you want the game to be in.
-Finally, do you want to have more than one enemy type and if so what sorts of enemy types do you want in the game? For example, do you want slow tanky enemies, fast enemies or ranged enemies and if we have the time would you want us to include a boss enemy possibly similar to Bowser in the Mario games?
+-First off, we want to know if there are any specific game mechanics that you want included, such as jump pads or a dash ability. On the same note, are there any mechanics that are generally included in platformers that you don't want in your game?
+
+-Is there a specific art style or theme you want for the game? We understand that any art that we put into the game will be placeholders for your own art, but we still want our placeholder art to fit the style you want the game to be in.
+
+-Finally, do you want to have more than one enemy type and if so what sorts of enemy types do you want in the game? For example, do you want slow tanky enemies, fast enemies or ranged enemies and if we have the time would you want us to include a boss enemy possibly similar to Bowser in the Mario games?
 
 Thank you for your time
 Regards
