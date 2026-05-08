@@ -57,10 +57,13 @@ Kind regards,
 Arden Sedmak 
 
 ## Email 2 — Oscar Sheard (SideScroll Syndicate)
-**Date** 8/5/2026
-**To** Arden Sedmark 
-**From** Oscar Sheard
-**Subject** Clarification on Game Mechanics and General Theme/Vibe of the game
+**Date:** 8/5/2026
+
+**To:** Arden Sedmark 
+
+**From:** Oscar Sheard
+
+**Subject:** Clarification on Game Mechanics and General Theme/Vibe of the game
 Hello Arden,
 
 Our team at SideScroll Syndicate almost have everything they need to create your game. There are just a few final things that we need clarification on so that we will be able to make a game that best suits your vision.
