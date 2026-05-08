@@ -74,9 +74,9 @@ Our team at SideScroll Syndicate almost have everything they need to create your
 
 -Finally, do you want to have more than one enemy type and if so what sorts of enemy types do you want in the game? For example, do you want slow tanky enemies, fast enemies or ranged enemies and if we have the time would you want us to include a boss enemy possibly similar to Bowser in the Mario games?
 
-Thank you for your time 
-Regards 
-Oscar Sheard 
+Thank you for your time   
+Regards,   
+Oscar Sheard   
 SideScroll Syndicate
 
 ## Email 3 — Member 3
