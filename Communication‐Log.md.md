@@ -79,5 +79,19 @@ Regards,
 Oscar Sheard   
 SideScroll Syndicate
 
+Reply 2
+
+Hi SideScroll Syndicate,
+
+There's nothing specific that I don't want in the game. 
+
+Any 2D sprite art will be similar enough to work with my art! Especially if it's scalable to the power of 2.
+
+I think right now I'd like a basic "goomba" type enemy to walk between two points. Although, I'd love to be able to adjust walk speed to create a "new" type. If there's time I'd love to see a flying enemy. There's no need for a boss enemy! Thanks.
+
+Kind regards,
+
+Arden Sedmak
+
 ## Email 3 — Member 3
 (Insert email)
